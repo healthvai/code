@@ -1,0 +1,4 @@
+aiogram>=3.0
+httpx>=0.25
+Pillow>=10.0
+python-dotenv>=1.0
